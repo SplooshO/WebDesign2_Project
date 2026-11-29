@@ -1,0 +1,33 @@
+auth.php - checks if session is started and starts it if it isn't, controls the csrf token generation and checks, makes flash messages that appear on page redirect
+
+cancel_registration.php - Lets a user cancel their own registration to an event from the profile page
+
+dashboard.php - shows the total members, upcoming events and how many you are registered too, admins also see newest members and all registrations
+
+database.sql - has the sql code that creates the database and tables
+
+db.php - connects to the database and handles PDO errors
+
+events.php - handles all the features with the events page including searching with bootstrap, creating, editing, registering, and deleting events with the post and get methods
+
+footer.php - adds a small front end feature to the bottom of the page with bootstrap
+
+header.php - the header at the top of all pages built with bootstrap, includes a navbar element
+
+login.php - handles the user login including password verification and starts the session, also skips this page if the user is already logged in
+
+logout.php - handles the logout which deletes the session and returns to the login page
+
+members.php - handles all the member logging features that the admin has access to such as creating, updating, and deleting members. Also handles the search bar for members using bootstrap
+
+profile.php - shows the users main information pulled from the database, also shows currently registered events and allows event cancellation
+
+register.php - handles user registration and adds the user to the database after registration also has the code for the form and bootstrap validation for it
+
+register_event.php - handles when users register for events, is called by events.php and answers with JSON
+
+search_members.php - handles the search feature for the members page by returning JSON when called in members.php
+
+style.css - a bit of extra styling on the bootstrap front-end
+
+users.php - handles the user page that can be accessed by admins, uses PHP and prepared statements to allow admins to change members to admins, reset passwords, and delete users. Also has a search bar made with bootstrap
